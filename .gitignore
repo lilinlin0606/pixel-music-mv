@@ -1,0 +1,17 @@
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.ass
+*.srt
+*.lrc
+*.zip
+*.exe
+.env*
+__pycache__/
+node_modules/
+preview.png
+storyboard.json
